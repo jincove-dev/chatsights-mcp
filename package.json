@@ -1,0 +1,33 @@
+{
+  "name": "chatsights-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) stdio bridge for ChatSights AI visibility, citation gap, query fan-out, crawler log, and prompt tracking.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://chatsights.com/integrations/mcp",
+  "bin": {
+    "chatsights-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "smithery.yaml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "seo",
+    "geo",
+    "aeo",
+    "ai-visibility",
+    "chatgpt",
+    "perplexity",
+    "claude",
+    "cursor",
+    "chatsights"
+  ]
+}
