@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.chatsights/ai-visibility",
+  "title": "ChatSights AI Visibility & GEO",
+  "description": "Track AI brand mentions, citations, query fan-out, AI crawler logs, and prompts across ChatGPT, Perplexity, Gemini, and Google AI Overviews.",
+  "version": "1.0.0",
+  "websiteUrl": "https://chatsights.com/integrations/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chatsights.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer csk_... scoped workspace API key from ChatSights",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "chatsights-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CHATSIGHTS_API_KEY",
+          "description": "Scoped workspace API key (csk_...) created in ChatSights Settings -> API & MCP",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
