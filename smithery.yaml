@@ -1,0 +1,25 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - apiKey
+    properties:
+      apiKey:
+        type: string
+        title: ChatSights API Key
+        description: Scoped workspace API key (csk_...) from https://chatsights.com/app
+      mcpUrl:
+        type: string
+        title: MCP Endpoint URL
+        default: https://chatsights.com/api/mcp
+        description: Override endpoint only for self-hosted or staging instances.
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "chatsights-mcp"],
+      env: {
+        CHATSIGHTS_API_KEY: config.apiKey,
+        CHATSIGHTS_MCP_URL: config.mcpUrl || "https://chatsights.com/api/mcp"
+      }
+    })
